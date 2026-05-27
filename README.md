@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Amar Kumar
 
-<!--
-**Amar-8008/Amar-8008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer  
+🚀 Passionate about building modern web applications  
+🌱 Currently learning advanced backend development and cloud technologies  
 
-Here are some ideas to get you started:
+## Tech Stack
+- ASP.NET
+- ASP.NET Core
+- Rest Api's
+- C#
+- Entity Framework
+- Node.js
+- PHP
+- Ms Sql Server
+- JavaScript
+- HTML/CSS
+- Bootstrap
+- Bootswatch
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Employee Salary Management System
+- E-commerce Project
+- National Park Api Based 
+- Full Stack Web Applications
+
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/amar-kumar-65401024b/
+- GitHub: https://github.com/Amar-8008
